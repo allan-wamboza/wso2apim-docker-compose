@@ -17,7 +17,7 @@ services:
       - ./logs:/home/wso2carbon/wso2am-4.7.0/repository/logs
       - ./solr:/home/wso2carbon/wso2am-4.7.0/solr
       - ./lib/postgresql-42.7.13.jar:/home/wso2carbon/wso2am-4.7.0/repository/components/lib/postgresql-42.7.13.jar
-      - ./lib/com.sybyl.wso2.password.history.validator-1.0.0.jar:/home/wso2carbon/wso2am-4.7.0/repository/components/dropins/com.sybyl.wso2.password.history.validator-1.0.0.jar
+      - ./dropins/com.sybyl.wso2.password.history.validator-1.0.0.jar:/home/wso2carbon/wso2am-4.7.0/repository/components/dropins/com.sybyl.wso2.password.history.validator-1.0.0.jar
       - ./locales/en.json:/home/wso2carbon/wso2am-4.7.0/repository/deployment/server/webapps/devportal/site/public/locales/en.json
     networks:
       # - quickstart_default
