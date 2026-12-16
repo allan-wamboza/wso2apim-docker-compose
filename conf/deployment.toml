@@ -382,3 +382,16 @@ permissions = ["/permission/admin"]
 
 [encryption]
 key = "7d53af858986b3515bc48b38cdd3d1b8e8fb238a1a6f3367b0394e65d9a26302"
+
+[[event_handler]]
+name = "passwordHistoryValidator"
+subscriptions = ["PRE_UPDATE_CREDENTIAL", "PRE_UPDATE_CREDENTIAL_WITH_ID",
+                 "PRE_UPDATE_CREDENTIAL_BY_ADMIN", "PRE_UPDATE_CREDENTIAL_BY_ADMIN_WITH_ID",
+                 "POST_UPDATE_CREDENTIAL", "POST_UPDATE_CREDENTIAL_WITH_ID",
+                 "POST_UPDATE_CREDENTIAL_BY_ADMIN", "POST_UPDATE_CREDENTIAL_BY_ADMIN_WITH_ID",
+                 "POST_ADD_USER", "POST_ADD_USER_WITH_ID",
+                 "PRE_DELETE_USER_WITH_ID", "POST_DELETE_USER", "POST_DELETE_USER_WITH_ID"]
+[event_handler.properties]
+enable = true
+count = 5
+
