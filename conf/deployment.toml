@@ -258,7 +258,7 @@ default_language = "en"
 [multichannel_notification.sms]
 enable = true
 from = "8xxx"                                         # sender number / short code
-api_url = "http://sms-simulator:8090/api/v1/send"
+api_url = "http://sms-simulator:8090/api/sms/send"
 username = "wso2"                                     # username + password => Authorization: Basic ...
 password = "wso2pass"
 api_key = ""                                          # set => adds the api key header below
