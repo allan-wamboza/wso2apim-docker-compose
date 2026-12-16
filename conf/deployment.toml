@@ -7,7 +7,7 @@ server_role = "default"
 
 [super_admin]
 username = "admin"
-password = "admin"
+password = "admin1"
 create_admin_account = true
 
 [user_store]
@@ -391,6 +391,7 @@ subscriptions = ["PRE_UPDATE_CREDENTIAL", "PRE_UPDATE_CREDENTIAL_WITH_ID",
                  "POST_UPDATE_CREDENTIAL_BY_ADMIN", "POST_UPDATE_CREDENTIAL_BY_ADMIN_WITH_ID",
                  "POST_ADD_USER", "POST_ADD_USER_WITH_ID",
                  "PRE_DELETE_USER_WITH_ID", "POST_DELETE_USER", "POST_DELETE_USER_WITH_ID"]
+
 [event_handler.properties]
 enable = true
 count = 5
