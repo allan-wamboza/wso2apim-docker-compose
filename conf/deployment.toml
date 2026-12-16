@@ -117,7 +117,10 @@ type = "elk"
 
 [apim.ai]
 enable = true
-key = ""
+key = "QjZMaGlYczdHR2dzM2ZmZlZBbHU5bWRZVFdVYTpMbVB3M18xSTg0STBZd05mdXNoNFpHUmtsUm9kS3VQWWJuQmpKNjhlMGxNYQ=="
+endpoint = "https://dev-tools.wso2.com/apim-ai-service/v2"
+tokenEndpoint = "https://api.asgardeo.io/t/wso2devtools/oauth2/token"
+token_endpoint = "https://api.asgardeo.io/t/wso2devtools/oauth2/token"
 
 [apim.key_manager]
 enable_lightweight_apikey_generation = true
@@ -257,7 +260,7 @@ default_language = "en"
 
 [multichannel_notification.sms]
 enable = true
-from = "8xxx"                                         # sender number / short code
+from = "EthioTelecom-APIM"                                         # sender number / short code
 api_url = "http://sms-simulator:8090/api/sms/send"
 username = "wso2"                                     # username + password => Authorization: Basic ...
 password = "wso2pass"
